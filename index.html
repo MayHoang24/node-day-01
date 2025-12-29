@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Todo List App</title>
+        <link rel="stylesheet" href="./styles.css" />
+    </head>
+    <body>
+        <div class="container">
+            <div class="header">
+                <h1>📝 Todo List App</h1>
+                <div class="api-status" id="apiStatus">Đang kết nối API...</div>
+            </div>
+
+            <div class="add-section">
+                <div class="input-group">
+                    <input
+                        type="text"
+                        id="todoName"
+                        placeholder="Tên công việc..."
+                    />
+                    <button class="btn-add" onclick="addTodo()">
+                        ➕ Thêm
+                        <span class="method-badge badge-post">POST</span>
+                    </button>
+                </div>
+                <input
+                    type="text"
+                    id="todoDesc"
+                    placeholder="Mô tả (không bắt buộc)..."
+                />
+            </div>
+
+            <div class="todo-list" id="todoList">
+                <div class="loading">⏳ Đang tải dữ liệu...</div>
+            </div>
+        </div>
+
+        <script src="./index.js"></script>
+    </body>
+</html>
